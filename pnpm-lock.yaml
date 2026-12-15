@@ -9,19 +9,26 @@ importers:
   .:
     dependencies:
       '@angular/core':
-        specifier: 7.2.0
-        version: 7.2.0(rxjs@6.6.7)(zone.js@0.8.29)
+        specifier: 20.3.28
+        version: 20.3.28(rxjs@6.6.7)
       socket.io:
         specifier: 2.4.1
         version: 2.4.1
 
 packages:
 
-  '@angular/core@7.2.0':
-    resolution: {integrity: sha512-tlCDDM9IknXvVLk1sg0lzCO4OREM54i1bFtTpl5kPtugK6l4kYCOH78UzDPHnOzzI3LGLj8Hb2NiObVa9c4fdg==}
+  '@angular/core@20.3.28':
+    resolution: {integrity: sha512-R28TMoEr+mBUswemFWZdHAuK2WDSs+6eYFBg6XrBmlMlmG4YkWeNFxRbJNYDkF8RH+fpguS+iUH63yLpts22dA==}
+    engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     peerDependencies:
-      rxjs: ^6.0.0
-      zone.js: ~0.8.26
+      '@angular/compiler': 20.3.28
+      rxjs: ^6.5.3 || ^7.4.0
+      zone.js: ~0.15.0
+    peerDependenciesMeta:
+      '@angular/compiler':
+        optional: true
+      zone.js:
+        optional: true
 
   accepts@1.3.8:
     resolution: {integrity: sha512-PYAthTa2m2VKxuvSD3DPC/Gy+U+sOA1LAuT8mkmRuvw+NACSaeXEQ+NHcVF7rONl6qcaxV3Uuemwawk+7+SJLw==}
@@ -152,6 +159,9 @@ packages:
   tslib@1.14.1:
     resolution: {integrity: sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==}
 
+  tslib@2.9.1:
+    resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
   ws@7.4.6:
     resolution: {integrity: sha512-YmhHDO4MzaDLB+M9ym/mDA5z0naX8j7SIlT8f8z+I0VtzsRbekxEutHSme7NPS2qE8StCYQNUnfWdXta/Yu85A==}
     engines: {node: '>=8.3.0'}
@@ -183,16 +193,12 @@ packages:
   yeast@0.1.2:
     resolution: {integrity: sha512-8HFIh676uyGYP6wP13R/j6OJ/1HwJ46snpvzE7aHAN3Ryqh2yX6Xox2B4CUmTwwOIzlG3Bs7ocsP5dZH/R1Qbg==}
 
-  zone.js@0.8.29:
-    resolution: {integrity: sha512-mla2acNCMkWXBD+c+yeUrBUrzOxYMNFdQ6FGfigGGtEVBPJx07BQeJekjt9DmH1FtZek4E9rE1eRR9qQpxACOQ==}
-
 snapshots:
 
-  '@angular/core@7.2.0(rxjs@6.6.7)(zone.js@0.8.29)':
+  '@angular/core@20.3.28(rxjs@6.6.7)':
     dependencies:
       rxjs: 6.6.7
-      tslib: 1.14.1
-      zone.js: 0.8.29
+      tslib: 2.9.1
 
   accepts@1.3.8:
     dependencies:
@@ -351,6 +357,8 @@ snapshots:
 
   tslib@1.14.1: {}
 
+  tslib@2.9.1: {}
+
   ws@7.4.6: {}
 
   ws@7.5.10: {}
@@ -358,5 +366,3 @@ snapshots:
   xmlhttprequest-ssl@1.6.3: {}
 
   yeast@0.1.2: {}
-
-  zone.js@0.8.29: {}
